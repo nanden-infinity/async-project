@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Punch",
+    "damage": 10,
+    "type": "physical"
+  },
+  {
+    "id": 2,
+    "name": "Kick",
+    "damage": 12,
+    "type": "physical"
+  },
+  {
+    "id": 3,
+    "name": "Fireball",
+    "damage": 18,
+    "type": "magic"
+  },
+  {
+    "id": 4,
+    "name": "Heal",
+    "heal": 20,
+    "type": "support"
+  },
+  {
+    "id": 5,
+    "name": "Shield",
+    "defense": 15,
+    "type": "support"
+  },
+  {
+    "id": 6,
+    "name": "Lightning Strike",
+    "damage": 25,
+    "type": "magic"
+  },
+  {
+    "id": 7,
+    "name": "Dodge",
+    "evasion": 30,
+    "type": "physical"
+  },
+  {
+    "id": 8,
+    "name": "Power Slam",
+    "damage": 20,
+    "type": "physical"
+  }
+]
