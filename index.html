@@ -1,40 +1,75 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/output.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-  <title>Landing-Page</title>
-</head>
-
-<body>
-  <header>
-    <div class="logo">LOGO</div>
-    <nav>
-      <a href="">Home</a>
-      <a href="">Services</a>
-      <a href="">Info</a>
-    </nav>
-  </header>
-
-    <section>
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Parcel + PostCSS + HMR</title>
+  </head>
+  <body>
+    <header>
       <div class="container">
-       <div class="overlay hidden" id="overlay">
-        <div id="spinner" class="spinner "></div>
-       </div>
-
-        <ul class="list--items">
-          
-          </li>
-        </ul>
+        <div class="logo">Logo</div>
+        <nav>
+          <ul class="list--menu">
+            <li class="list--item"><a href="#home">Home</a></li>
+            <li class="list--item"><a href="#service">Services</a></li>
+            <li class="list--item"><a href="#info">Info</a></li>
+          </ul>
+        </nav>
+        <button data-menu="mobile">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.25"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="visible lucide lucide-grip-icon lucide-grip"
+          >
+            <circle cx="12" cy="5" r="1" />
+            <circle cx="19" cy="5" r="1" />
+            <circle cx="5" cy="5" r="1" />
+            <circle cx="12" cy="12" r="1" />
+            <circle cx="19" cy="12" r="1" />
+            <circle cx="5" cy="12" r="1" />
+            <circle cx="12" cy="19" r="1" />
+            <circle cx="19" cy="19" r="1" />
+            <circle cx="5" cy="19" r="1" />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.25"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="hidden lucide lucide-ellipsis-vertical-icon lucide-ellipsis-vertical"
+          >
+            <circle cx="12" cy="12" r="1" />
+            <circle cx="12" cy="5" r="1" />
+            <circle cx="12" cy="19" r="1" />
+          </svg>
+        </button>
       </div>
+    </header>
+    <section>
+      <h1>Section Hero</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, cum?</p>
+      <div class="links">
+        <a href="">Find more...</a>
+        <a href="">Subscribe</a>
+      </div>
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci
+        maxime nulla cumque saepe tempore accusamus! Qui voluptatibus ab maiores
+        eaque.
+      </p>
     </section>
-  <script src="script.js"></script>
-</body>
-
+    <script type="module" src="./src/main.js"></script>
+  </body>
 </html>

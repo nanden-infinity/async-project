@@ -46,5 +46,10 @@
     "name": "Power Slam",
     "damage": 20,
     "type": "physical"
+  }, {
+    "id": 9,
+    "name": "Prison Break",
+    "damage": 44,
+    "type": "Series"
   }
 ]

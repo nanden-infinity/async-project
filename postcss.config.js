@@ -1,27 +1,22 @@
 export default {
   plugins: {
-    'postcss-import': {},
-    'postcss-simple-vars': {
-      variables: () => {
-        const spacing = '16px';
-        const base = '8px';
+    "postcss-import": {},
 
-        return {
-          primary: '#fff',
-          green: '#28a745',
-          amarelo: '#ffed4a',
-          black: '#2d2d17',
-          spacing,
-          mx: 'auto 20px',
-          base,
-          // variáveis calculadas
-          spacingLg: `calc(${spacing} * 2)`,
-        };
-  }
-  },
-    'postcss-custom-selectors': {},
-    'postcss-nested': {},
-    'postcss-custom-media': {},
+    "postcss-mixins": {},
+
+    "postcss-simple-vars": {
+      variables: {
+        primary: "#2ab460",
+        outlineColor: "#34ad63",
+        whiteSmoked: "#f8feff",
+        redDefault: "#e72415",
+        secondary: "#1c6037",
+        spacing: "16px",
+      },
+    },
+
+    "postcss-nested": {},
+    "postcss-custom-media": {},
     autoprefixer: {},
   },
 };
